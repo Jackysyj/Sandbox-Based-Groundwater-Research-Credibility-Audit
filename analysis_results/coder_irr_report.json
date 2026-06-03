@@ -1,0 +1,242 @@
+{
+  "metric": "human inter-rater reliability, coder1 (non-blind census) vs coder2 (blind re-check)",
+  "honest_caveat": "Coder 1 coded the census while able to see the LLM voted values (non-blind); coder 2 coded blind to both the LLM and coder 1. This is therefore a non-blind-vs-blind human agreement, not a two-blind-coder reliability. High agreement shows the coding scheme is reproducible; low-kappa fields localise the genuinely interpretive ones.",
+  "n_overlap_papers": 18,
+  "overlap_paper_ids": [
+    "030",
+    "033",
+    "038",
+    "041",
+    "048",
+    "053",
+    "059",
+    "061",
+    "062",
+    "067",
+    "080",
+    "083",
+    "085",
+    "086",
+    "105",
+    "110",
+    "111",
+    "112"
+  ],
+  "fields": {
+    "scale_class": {
+      "kappa": 1.0,
+      "po_observed": 1.0,
+      "pe_chance": 0.4136,
+      "n": 18,
+      "n_categories": 3,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "geometry": {
+      "kappa": 0.7955,
+      "po_observed": 0.8889,
+      "pe_chance": 0.4568,
+      "n": 18,
+      "n_categories": 3,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "porous_medium": {
+      "kappa": 1.0,
+      "po_observed": 1.0,
+      "pe_chance": 0.4506,
+      "n": 18,
+      "n_categories": 3,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "water_type": {
+      "kappa": 0.4545,
+      "po_observed": 0.6667,
+      "pe_chance": 0.3889,
+      "n": 6,
+      "n_categories": 3,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "field_relevance_claimed": {
+      "kappa": null,
+      "po_observed": 1.0,
+      "pe_chance": 1.0,
+      "n": 18,
+      "n_categories": 1,
+      "note": "kappa undefined (no chance disagreement, e.g. constant field)",
+      "type": "objective_nominal"
+    },
+    "real_groundwater_used": {
+      "kappa": 0.0,
+      "po_observed": 0.9444,
+      "pe_chance": 0.9444,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "real_soil_or_sediment_used": {
+      "kappa": 0.7692,
+      "po_observed": 0.9444,
+      "pe_chance": 0.7593,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "field_parameters_used": {
+      "kappa": 0.7273,
+      "po_observed": 0.8889,
+      "pe_chance": 0.5926,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "paired_field_validation": {
+      "kappa": 1.0,
+      "po_observed": 1.0,
+      "pe_chance": 0.8951,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "R1_reports_uncertainty": {
+      "kappa": 0.5556,
+      "po_observed": 0.7778,
+      "pe_chance": 0.5,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "R2_n_replicates_geq_3": {
+      "kappa": null,
+      "po_observed": 1.0,
+      "pe_chance": 1.0,
+      "n": 18,
+      "n_categories": 1,
+      "note": "kappa undefined (no chance disagreement, e.g. constant field)",
+      "type": "objective_nominal"
+    },
+    "R3_controls_included": {
+      "kappa": 0.1111,
+      "po_observed": 0.5556,
+      "pe_chance": 0.5,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "R4_long_term_geq_30d": {
+      "kappa": 1.0,
+      "po_observed": 1.0,
+      "pe_chance": 0.8951,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "R5_field_validation_or_real_water": {
+      "kappa": 1.0,
+      "po_observed": 1.0,
+      "pe_chance": 0.8951,
+      "n": 18,
+      "n_categories": 2,
+      "note": null,
+      "type": "objective_nominal"
+    },
+    "experiment_role": {
+      "kappa": 0.4286,
+      "po_observed": 0.5556,
+      "pe_chance": 0.2222,
+      "n": 18,
+      "n_categories": 5,
+      "note": null,
+      "type": "interpretive_nominal"
+    },
+    "scale_class_basis": {
+      "kappa": null,
+      "note": "no comparable cells",
+      "n": 0,
+      "type": "interpretive_nominal"
+    },
+    "duration_basis": {
+      "kappa": null,
+      "note": "no comparable cells",
+      "n": 0,
+      "type": "interpretive_nominal"
+    },
+    "field_relevance_level": {
+      "kappa_weighted_linear": 0.7764,
+      "exact_agreement": 0.8889,
+      "mean_observed_disagreement": 0.0556,
+      "n": 18,
+      "note": null,
+      "type": "interpretive_ordinal"
+    },
+    "year": {
+      "type": "numeric",
+      "pct_agreement_within_tol": 1.0,
+      "tol": 0.0,
+      "n": 18
+    },
+    "length_cm": {
+      "type": "numeric",
+      "pct_agreement_within_tol": 0.9444,
+      "tol": 0.1,
+      "n": 18
+    },
+    "width_cm": {
+      "type": "numeric",
+      "pct_agreement_within_tol": 1.0,
+      "tol": 0.1,
+      "n": 17
+    },
+    "height_cm": {
+      "type": "numeric",
+      "pct_agreement_within_tol": 1.0,
+      "tol": 0.1,
+      "n": 18
+    },
+    "study_duration_days": {
+      "type": "numeric",
+      "pct_agreement_within_tol": 0.75,
+      "tol": 0.1,
+      "n": 16
+    },
+    "control_type": {
+      "type": "diagnostic_not_in_mean",
+      "kappa": 0.0753,
+      "po_observed": 0.1667,
+      "pe_chance": 0.0988,
+      "n": 18,
+      "n_categories": 4,
+      "note": null,
+      "coder1_distribution": {
+        "none": 12,
+        "untreated": 4,
+        "other": 2
+      },
+      "coder2_distribution": {
+        "hydraulic_only": 7,
+        "other": 10,
+        "none": 1
+      }
+    }
+  },
+  "summary": {
+    "objective_fields_mean_kappa": 0.7011,
+    "objective_fields_n": 12,
+    "objective_micro_raw_agreement": 0.9167,
+    "objective_micro_raw_agreement_cells": 240,
+    "interpretive_fields_mean_kappa": 0.6025,
+    "interpretive_fields_n": 2,
+    "objective_interpretation": "substantial",
+    "interpretive_interpretation": "substantial",
+    "kappa_vs_raw_note": "Mean kappa is dragged down by the kappa paradox on near-constant fields (e.g. real_groundwater_used all 'no', R3 mostly 1). The micro raw agreement is the metric directly comparable to the LLM-vs-human F1 (both raw agreement)."
+  }
+}

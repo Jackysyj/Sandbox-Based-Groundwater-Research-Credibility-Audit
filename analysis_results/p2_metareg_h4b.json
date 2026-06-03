@@ -1,0 +1,244 @@
+{
+  "metric": "P2/§13 meta-regression + H4b descriptive + homogeneity (confirmatory, post OSF lock)",
+  "n_pool_papers": 45,
+  "n_poolable_outcomes": 166,
+  "uncertainty_reported_n": 0,
+  "_uncertainty_note": "0/166 outcomes report a usable numeric uncertainty value (8 outcomes name SD as the dispersion type but transcribe no number; the rest are silent). A P4/R1 finding; forest + heterogeneity variance is therefore imputed (n per §15 #6).",
+  "rf_prescreen": {
+    "ranked": [
+      {
+        "moderator": "log_init_conc",
+        "perm_importance": 0.5661,
+        "sd": 0.1355
+      },
+      {
+        "moderator": "log_duration",
+        "perm_importance": 0.1757,
+        "sd": 0.0366
+      },
+      {
+        "moderator": "log_meas_days",
+        "perm_importance": 0.1688,
+        "sd": 0.0401
+      },
+      {
+        "moderator": "year",
+        "perm_importance": 0.0861,
+        "sd": 0.0219
+      },
+      {
+        "moderator": "rigor",
+        "perm_importance": 0.0423,
+        "sd": 0.0206
+      },
+      {
+        "moderator": "validates",
+        "perm_importance": 0.0231,
+        "sd": 0.0143
+      },
+      {
+        "moderator": "scale_class",
+        "perm_importance": 0.0151,
+        "sd": 0.0082
+      }
+    ],
+    "oob_r2": 0.5694,
+    "n": 64
+  },
+  "rf_top_moderators": [
+    "log_init_conc",
+    "log_duration",
+    "log_meas_days",
+    "year",
+    "rigor",
+    "validates"
+  ],
+  "heterogeneity": {
+    "k_outcomes": 166,
+    "n_imputed_for_vi": 3,
+    "Q": 93.443,
+    "df": 165,
+    "Q_p": 1.0,
+    "tau2_logit": 0.0,
+    "I2_pct": 0.0,
+    "typical_within_var": 2.5973,
+    "pooled_logit_mean": 0.4157,
+    "variance_decomposition": {
+      "var_between_papers": 3.8681,
+      "var_within_paper_between_outcomes": 2.8137,
+      "icc_paper": 0.5789,
+      "pct_variance_between_papers": 57.9,
+      "_note": "intercept-only multilevel decomposition on logit-removal; needs NO sampling-variance imputation (unlike tau^2/I^2/Q above)"
+    },
+    "_caveat": "tau^2/I^2/Q are CONDITIONAL on imputed n (0/166 outcomes report SD/SE/CI); interpret only with the sensitivity band in 'heterogeneity_sensitivity'. The variance_decomposition block is imputation-free and is the preferred heterogeneity summary."
+  },
+  "heterogeneity_sensitivity": {
+    "n=2": {
+      "tau2_logit": 0.0,
+      "I2_pct": 0.0,
+      "Q": 67.827,
+      "Q_p": 1.0
+    },
+    "n=3": {
+      "tau2_logit": 0.0,
+      "I2_pct": 0.0,
+      "Q": 93.443,
+      "Q_p": 1.0
+    },
+    "n=5": {
+      "tau2_logit": 0.0,
+      "I2_pct": 0.0,
+      "Q": 144.658,
+      "Q_p": 0.8713
+    },
+    "n=10": {
+      "tau2_logit": 0.5905,
+      "I2_pct": 39.5,
+      "Q": 272.667,
+      "Q_p": 0.0
+    }
+  },
+  "meta_regression": {
+    "n_obs": 64,
+    "n_papers": 18,
+    "moderators_tested": [
+      "log_init_conc",
+      "log_duration",
+      "log_meas_days",
+      "year",
+      "rigor",
+      "validates"
+    ],
+    "bonferroni_alpha": 0.0083,
+    "estimator": "REML multilevel (random intercept/paper); approximates pre-registered rma.mv+CR2",
+    "paths": {
+      "log_init_conc": {
+        "std_coef": -0.3908,
+        "se": 0.1797,
+        "p": 0.0297,
+        "ci95": [
+          -0.7431,
+          -0.0385
+        ],
+        "sig_uncorrected": true,
+        "sig_bonferroni": false
+      },
+      "log_duration": {
+        "std_coef": -1.2555,
+        "se": 0.7716,
+        "p": 0.1037,
+        "ci95": [
+          -2.7679,
+          0.2568
+        ],
+        "sig_uncorrected": false,
+        "sig_bonferroni": false
+      },
+      "log_meas_days": {
+        "std_coef": 1.7654,
+        "se": 0.7595,
+        "p": 0.0201,
+        "ci95": [
+          0.2767,
+          3.2541
+        ],
+        "sig_uncorrected": true,
+        "sig_bonferroni": false
+      },
+      "year": {
+        "std_coef": 0.0037,
+        "se": 0.2613,
+        "p": 0.9886,
+        "ci95": [
+          -0.5084,
+          0.5159
+        ],
+        "sig_uncorrected": false,
+        "sig_bonferroni": false
+      },
+      "rigor": {
+        "std_coef": -0.1311,
+        "se": 0.2028,
+        "p": 0.518,
+        "ci95": [
+          -0.5285,
+          0.2663
+        ],
+        "sig_uncorrected": false,
+        "sig_bonferroni": false
+      },
+      "validates": {
+        "std_coef": -0.5291,
+        "se": 0.2043,
+        "p": 0.0096,
+        "ci95": [
+          -0.9296,
+          -0.1286
+        ],
+        "sig_uncorrected": true,
+        "sig_bonferroni": false
+      }
+    }
+  },
+  "h4b_descriptive": {
+    "n_papers": 38,
+    "spearman_rho": 0.0655,
+    "spearman_p": 0.6959,
+    "pearson_r": -0.0422,
+    "pearson_p": 0.8015,
+    "direction": "positive",
+    "H4b_supported": false,
+    "interpretation": "descriptive only; pre-registered as Spearman rho<0, p<0.05"
+  },
+  "homogeneity": {
+    "scale_class": {
+      "n_unique": 3,
+      "entropy_bits": 1.078,
+      "entropy_normalized": 0.68,
+      "dominant_value_share": 0.622,
+      "dist": {
+        "0": 16,
+        "1": 28,
+        "2": 1
+      }
+    },
+    "validates": {
+      "n_unique": 3,
+      "entropy_bits": 1.209,
+      "entropy_normalized": 0.762,
+      "dominant_value_share": 0.533,
+      "dist": {
+        "0": 24,
+        "1": 19,
+        "2": 2
+      }
+    },
+    "claims": {
+      "n_unique": 1,
+      "entropy_bits": -0.0,
+      "entropy_normalized": -0.0,
+      "dominant_value_share": 1.0,
+      "dist": {
+        "1": 45
+      }
+    },
+    "rigor": {
+      "mean": 1.356,
+      "sd": 0.847,
+      "min": 0.0,
+      "max_observed": 3.0,
+      "max_possible": 5,
+      "pct_at_or_below_2": 91.1,
+      "n_unique": 4,
+      "ceiling_unused": "max observed 3 of 5"
+    },
+    "removal_pct": {
+      "mean": 70.62,
+      "sd": 24.67,
+      "cv": 0.349,
+      "pct_ge_90": 34.2,
+      "pct_ge_99": 7.9
+    },
+    "_summary": "Pool is methodologically homogeneous: claims constant (100% yes), scale + validates dominated by one cell, rigor ceiling-compressed (<=3 of 5), removal piled near ceiling. Low predictor variance is why no causal path is estimable with power; this homogeneity is itself the P4/P5 finding."
+  }
+}

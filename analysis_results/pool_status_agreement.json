@@ -1,0 +1,30 @@
+{
+  "metric": "Fleiss' kappa, pool_status (HIGH/CONTINGENT/UNLIKELY), 3 models",
+  "rationale": "include/exclude has zero variance (all 123 retained); pool_status is the variance-bearing node that defines the 45-paper pool",
+  "fleiss": {
+    "kappa": 0.8059,
+    "P_bar_observed": 0.9024,
+    "P_e_chance": 0.4974,
+    "n_items": 123,
+    "n_raters": 3,
+    "category_proportions": {
+      "HIGH": 0.3144,
+      "CONTINGENT": 0.0569,
+      "UNLIKELY": 0.6287
+    },
+    "interpretation": "almost perfect"
+  },
+  "unanimous_3of3": 105,
+  "unanimous_pct": 85.4,
+  "n_papers_full_vote": 123,
+  "human_spot_check": {
+    "n_papers": 10,
+    "pool_status_match_n": 10,
+    "pool_status_match_pct": 100.0,
+    "agreement_level_distribution": {
+      "3/3": 9,
+      "2/3": 1,
+      "0/3": 0
+    }
+  }
+}

@@ -1,0 +1,326 @@
+{
+  "schema_version": "spot_check_report_v1",
+  "generated_at": "2026-05-25T11:38:20",
+  "n_papers": 10,
+  "pool_status_match_n": 10,
+  "pool_status_match_pct": 100.0,
+  "agreement_level_distribution": {
+    "3/3": 9,
+    "2/3": 1,
+    "0/3": 0
+  },
+  "predefined_threshold_max_disagreements": 2,
+  "predefined_threshold_passed": true,
+  "field_mismatches": [
+    {
+      "paper_id": "044",
+      "field": "technology_class",
+      "llm": "surfactant_flushing",
+      "truth": "other"
+    },
+    {
+      "paper_id": "071",
+      "field": "technology_class",
+      "llm": "bioremediation",
+      "truth": "bio-electrokinetic_coupled"
+    },
+    {
+      "paper_id": "111",
+      "field": "contaminant_class",
+      "llm": "other",
+      "truth": "heavy_metal"
+    }
+  ],
+  "per_paper": [
+    {
+      "paper_id": "006",
+      "agreement_level": "3/3",
+      "qwen": "HIGH",
+      "deepseek": "HIGH",
+      "gemini": "HIGH",
+      "fields": {
+        "pool_status": {
+          "llm": "HIGH",
+          "truth": "HIGH",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "nitroaromatic",
+          "truth": "nitroaromatic",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "bioremediation",
+          "truth": "bioremediation",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "removal_pct",
+          "truth": "removal_pct",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "021",
+      "agreement_level": "2/3",
+      "qwen": "HIGH",
+      "deepseek": "CONTINGENT",
+      "gemini": "HIGH",
+      "fields": {
+        "pool_status": {
+          "llm": "HIGH",
+          "truth": "HIGH",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "heavy_metal",
+          "truth": "heavy_metal",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "immobilization_pct",
+          "truth": "immobilization_pct",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "023",
+      "agreement_level": "3/3",
+      "qwen": "UNLIKELY",
+      "deepseek": "UNLIKELY",
+      "gemini": "UNLIKELY",
+      "fields": {
+        "pool_status": {
+          "llm": "UNLIKELY",
+          "truth": "UNLIKELY",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "petroleum_hydrocarbon",
+          "truth": "petroleum_hydrocarbon",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "none",
+          "truth": "none",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "030",
+      "agreement_level": "3/3",
+      "qwen": "UNLIKELY",
+      "deepseek": "UNLIKELY",
+      "gemini": "UNLIKELY",
+      "fields": {
+        "pool_status": {
+          "llm": "UNLIKELY",
+          "truth": "UNLIKELY",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "none",
+          "truth": "none",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "044",
+      "agreement_level": "3/3",
+      "qwen": "HIGH",
+      "deepseek": "HIGH",
+      "gemini": "HIGH",
+      "fields": {
+        "pool_status": {
+          "llm": "HIGH",
+          "truth": "HIGH",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "chlorinated_solvent",
+          "truth": "chlorinated_solvent",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "surfactant_flushing",
+          "truth": "other",
+          "match": false
+        },
+        "outcome_metric": {
+          "llm": "concentration_reduction_pct",
+          "truth": "concentration_reduction_pct",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "047",
+      "agreement_level": "3/3",
+      "qwen": "UNLIKELY",
+      "deepseek": "UNLIKELY",
+      "gemini": "UNLIKELY",
+      "fields": {
+        "pool_status": {
+          "llm": "UNLIKELY",
+          "truth": "UNLIKELY",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "none",
+          "truth": "none",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "071",
+      "agreement_level": "3/3",
+      "qwen": "HIGH",
+      "deepseek": "HIGH",
+      "gemini": "HIGH",
+      "fields": {
+        "pool_status": {
+          "llm": "HIGH",
+          "truth": "HIGH",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "bioremediation",
+          "truth": "bio-electrokinetic_coupled",
+          "match": false
+        },
+        "outcome_metric": {
+          "llm": "removal_pct",
+          "truth": "removal_pct",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "075",
+      "agreement_level": "3/3",
+      "qwen": "HIGH",
+      "deepseek": "HIGH",
+      "gemini": "HIGH",
+      "fields": {
+        "pool_status": {
+          "llm": "HIGH",
+          "truth": "HIGH",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "ZVI_nZVI",
+          "truth": "ZVI_nZVI",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "removal_pct",
+          "truth": "removal_pct",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "094",
+      "agreement_level": "3/3",
+      "qwen": "UNLIKELY",
+      "deepseek": "UNLIKELY",
+      "gemini": "UNLIKELY",
+      "fields": {
+        "pool_status": {
+          "llm": "UNLIKELY",
+          "truth": "UNLIKELY",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "none",
+          "truth": "none",
+          "match": true
+        }
+      }
+    },
+    {
+      "paper_id": "111",
+      "agreement_level": "3/3",
+      "qwen": "UNLIKELY",
+      "deepseek": "UNLIKELY",
+      "gemini": "UNLIKELY",
+      "fields": {
+        "pool_status": {
+          "llm": "UNLIKELY",
+          "truth": "UNLIKELY",
+          "match": true
+        },
+        "contaminant_class": {
+          "llm": "other",
+          "truth": "heavy_metal",
+          "match": false
+        },
+        "technology_class": {
+          "llm": "other",
+          "truth": "other",
+          "match": true
+        },
+        "outcome_metric": {
+          "llm": "none",
+          "truth": "none",
+          "match": true
+        }
+      }
+    }
+  ]
+}

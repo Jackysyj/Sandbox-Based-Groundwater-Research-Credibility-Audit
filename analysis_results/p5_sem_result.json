@@ -1,0 +1,180 @@
+{
+  "metric": "P5 piecewise SEM, 45-paper pool",
+  "dag": "year+scale+claims->rigor->removal<-validates",
+  "diagnostics": {
+    "n_pool_papers": 45,
+    "n_outcome_rows_poolable": 166,
+    "n_papers_in_outcomes": 38,
+    "year": {
+      "n": 45,
+      "mean": 2023.956,
+      "sd": 1.154,
+      "min": 2021.0,
+      "max": 2026.0,
+      "n_unique": 6
+    },
+    "scale_class": {
+      "n": 45,
+      "mean": 0.667,
+      "sd": 0.516,
+      "min": 0.0,
+      "max": 2.0,
+      "n_unique": 3,
+      "dist": {
+        "0": 16,
+        "1": 28,
+        "2": 1
+      }
+    },
+    "claims": {
+      "n": 45,
+      "mean": 1.0,
+      "sd": 0.0,
+      "min": 1.0,
+      "max": 1.0,
+      "n_unique": 1,
+      "dist": {
+        "1": 45
+      }
+    },
+    "validates": {
+      "n": 45,
+      "mean": 0.511,
+      "sd": 0.582,
+      "min": 0.0,
+      "max": 2.0,
+      "n_unique": 3,
+      "dist": {
+        "0": 24,
+        "1": 19,
+        "2": 2
+      }
+    },
+    "rigor": {
+      "n": 45,
+      "mean": 1.356,
+      "sd": 0.847,
+      "min": 0.0,
+      "max": 3.0,
+      "n_unique": 4
+    }
+  },
+  "warnings": [
+    "claims near-constant (sd=0.0, unique=1): its path is unestimable / unstable",
+    "d-sep claims_indep_removal failed: Singular matrix"
+  ],
+  "eq1_rigor": {
+    "n": 45,
+    "paths": {
+      "year": {
+        "std_coef": 0.0566,
+        "p": 0.714825270927886,
+        "ci95": [
+          -0.2538,
+          0.367
+        ],
+        "sig": false
+      },
+      "scale_class": {
+        "std_coef": -0.0811,
+        "p": 0.6006443406800943,
+        "ci95": [
+          -0.3915,
+          0.2293
+        ],
+        "sig": false
+      },
+      "claims": {
+        "std_coef": 0.0,
+        "p": NaN,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "sig": false
+      }
+    },
+    "r2": 0.0104
+  },
+  "eq2_removal": {
+    "n_obs": 166,
+    "n_papers": 38,
+    "paths": {
+      "rigor": {
+        "std_coef": -0.1097,
+        "p": 0.39532016510870616,
+        "ci95": [
+          -0.3626,
+          0.1432
+        ],
+        "sig": false
+      },
+      "validates": {
+        "std_coef": -0.111,
+        "p": 0.40833272119834907,
+        "ci95": [
+          -0.3741,
+          0.1521
+        ],
+        "sig": false
+      }
+    }
+  },
+  "dsep_basis_set": {
+    "year_indep_removal": 0.3116,
+    "scale_class_indep_removal": 0.0644,
+    "claims_indep_removal": null,
+    "validates_indep_rigor": 0.5321
+  },
+  "fishers_c": {
+    "C": 9.0801,
+    "df": 6,
+    "p": 0.1691,
+    "k_claims": 3,
+    "global_fit": "NOT rejected (good)"
+  },
+  "power_analysis": {
+    "icc_removal_logit": 0.5789,
+    "n_obs": 166,
+    "n_papers": 38,
+    "avg_cluster_size": 4.37,
+    "design_effect": 2.95,
+    "effective_n": 56.3,
+    "rigor_unique_values": 4,
+    "mde_at_n_eff_80pct": 0.38,
+    "mde_at_n_papers_80pct": 0.467,
+    "note_level2": "rigor is paper-constant (level-2); its effective n is bounded by n_papers, NOT the outcome rows. Nominal n=166 is illusory for this path.",
+    "sim_power_moderate_beta_0.30": 0.459,
+    "sim_power_large_beta_0.50": 0.716,
+    "sim_type1_at_beta_0": 0.045,
+    "decision_rule": "power(0.30)>=0.80 + observed null => TRUE NULL; power(0.30)<0.80 => INCONCLUSIVE"
+  },
+  "H5_verdict": {
+    "fishers_c_p_gt_0.05": true,
+    "at_least_one_main_path_sig": false,
+    "main_paths": {
+      "rigor->removal": {
+        "std_coef": -0.1097,
+        "p": 0.39532016510870616,
+        "ci95": [
+          -0.3626,
+          0.1432
+        ],
+        "sig": false
+      },
+      "validates->removal": {
+        "std_coef": -0.111,
+        "p": 0.40833272119834907,
+        "ci95": [
+          -0.3741,
+          0.1521
+        ],
+        "sig": false
+      }
+    },
+    "H5_PASS": false,
+    "well_powered_for_moderate_effect": false,
+    "null_status": "INCONCLUSIVE_UNDERPOWERED (cannot rule out a moderate effect)",
+    "interpretation": "H5 fails but the design is UNDERPOWERED (sim power at beta=0.30 = 0.459 < 0.80). Report as 'no evidence of, but underpowered to rule out, a causal effect' — NOT a demonstrated null. Root cause = methodological homogeneity of the 45-paper pool (a substantive, publishable finding). Revert to P1-P4 parallel (WR); SEM is the inconclusive capstone motivating 'the evidence base cannot yet support causal SEM'."
+  }
+}

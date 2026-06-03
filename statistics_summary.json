@@ -1,0 +1,712 @@
+{
+ "schema_version": "manuscript_stats_v1_jhm_reframe",
+ "generated_at": "2026-05-25, reframe-synced 2026-06-01",
+ "note": "Single source of truth for the JHM critical review. Phase 2 + Phase 3 deliverables. Reframed 2026-06-01: causal-direction hypotheses (H2/H4b/H5) all null -> descriptive credibility-audit review. Headline numbers also exposed as a flat truth table by scripts/validate_manuscript.py compute_truth_table().",
+ "preregistration": {
+  "status": "registration LOCKED and stands (osf.io/7z6rc, 2026-05-29 CST, embargo to 2026-10-01); the OSF preprint / follow-on public-submission route is not being pursued, but the locked registration is intact",
+  "platform": "OSF Registration osf.io/7z6rc (embargoed, immutable timestamp); legitimizes 'pre-registered' / 'confirmatory' for the H1-H6 analysis plan. See PROVENANCE.md.",
+  "protocol_file": "protocol/osf_preregistration_v1.md",
+  "ex_ante_lock": "H1-H6 and the analysis plan were locked on the OSF registration (2026-05-29) before the confirmatory quantitative analyses were run; integrity is anchored by that registration timestamp. The 2026-06-01 reframe re-narrates the pre-registered nulls as field-maturity evidence but does NOT alter the registration.",
+  "framework_version": "JHM reframe 2026-06-01 (descriptive credibility audit: P1 design space + P3 claim-validation headline + realism audit main figure + P4 rigor landscape + P2/H4b/P5 pre-registered nulls as field-maturity evidence)",
+  "lineage_framework_version": "v2.1 (four pillars P1-P4 + piecewiseSEM P5; superseded by 2026-06-01 reframe)",
+  "input_freeze_file": "data/input_freeze.sha256",
+  "input_freeze_date": "2026-05-29"
+ },
+ "corpus": {
+  "prisma_identified_n": 123,
+  "prisma_pool_high_n": 38,
+  "prisma_pool_contingent_n": 7,
+  "prisma_pool_unlikely_n": 78,
+  "prisma_pool_na_n": 0,
+  "c2_high_contingent_n": 45,
+  "c2_cross_cluster_n": 14
+ },
+ "voting": {
+  "voting_models": [
+   "qwen3.7-max",
+   "deepseek-v4-pro",
+   "gemini-3.1-pro-preview"
+  ],
+  "self_consistency_runs": 3,
+  "tie_break_order": "UNLIKELY > CONTINGENT > HIGH",
+  "temperature": 0.3,
+  "model_3_3_n": 105,
+  "model_2_3_n": 18,
+  "model_0_3_n": 0,
+  "model_3_3_pct": 85.4
+ },
+ "spot_check": {
+  "spot_check_n": 10,
+  "spot_check_match_n": 10,
+  "spot_check_match_pct": 100.0,
+  "spot_check_3_3_n": 9,
+  "spot_check_2_3_n": 1,
+  "spot_check_0_3_n": 0,
+  "predefined_threshold_max_disagreements": 2,
+  "predefined_threshold_passed": true,
+  "field_level_mismatch_n": 3
+ },
+ "audit": {
+  "audit_corrected_n": 0,
+  "audit_threshold_agreement_level": "0/3"
+ },
+ "v0_v1_comparison": {
+  "v0_method": "abstract-only, qwen3.7-max single-model",
+  "v0_high_n": 13,
+  "v1_method": "full-text, three-model voting with three self-consistency runs",
+  "v1_high_n": 38,
+  "v1_added_high_n": 26,
+  "v1_dropped_high_n": 1
+ },
+ "input_size": {
+  "prompt_chars_median": 42227,
+  "body_chars_median": 36030,
+  "abstract_head_chars_median": 3029
+ },
+ "dissent_breakdown_2_3": {
+  "n_total": 18,
+  "by_model": {
+   "gemini": 10,
+   "deepseek": 4,
+   "qwen": 4
+  },
+  "gemini_directional_pattern": "9 of 10 dissents were HIGH that the other two models did not support; gemini was the most permissive dissenter."
+ },
+ "high_contingent_by_primary_cluster": {
+  "C2_remediation": 31,
+  "C6_thermal": 4,
+  "C4_inversion": 3,
+  "C1_NAPL": 3,
+  "C5_transport": 3,
+  "C3_coastal": 1
+ },
+ "p3_lab_field_audit": {
+  "audit_n": 123,
+  "audit_model": "qwen3.7-max (single model, temperature 0.2)",
+  "audit_target_section": "Discussion + Conclusion (truncated to ~18k chars)",
+  "llm_tier_distribution": {
+   "none": 47,
+   "mentioned_only": 62,
+   "qualitative_comparison": 9,
+   "quantitative_paired": 5
+  },
+  "llm_promotion_candidates_n": 14,
+  "human_audit_outcome": {
+   "kept_n": 8,
+   "kept_quantitative_paired_n": 6,
+   "kept_qualitative_n": 2,
+   "rejected_n": 5,
+   "demoted_n": 1,
+   "promoted_n": 2,
+   "total_overrides_n": 8
+  },
+  "kept_paper_ids": [
+   "011",
+   "027",
+   "035",
+   "039",
+   "079",
+   "093",
+   "111",
+   "118"
+  ],
+  "kept_quantitative_paired_paper_ids": [
+   "027",
+   "035",
+   "039",
+   "079",
+   "093",
+   "118"
+  ],
+  "kept_qualitative_paper_ids": [
+   "011",
+   "111"
+  ],
+  "p3_pct_any_lab_field": 6.5,
+  "p3_pct_quantitative_paired": 4.9,
+  "rejected_paper_ids": [
+   "017",
+   "025",
+   "052",
+   "065",
+   "113"
+  ],
+  "demoted_paper_ids": [
+   "083"
+  ],
+  "rejection_reason_categories": {
+   "field_to_lab_parameterization_only": 3,
+   "cited_literature_not_authors_own": 2,
+   "literature_review_ranges_not_paired": 1
+  }
+ },
+ "journal_tier": {
+  "basis": "provisional 3-tier from DOI-derived journal; verify vs JCR 2024 Q1 Env Sci/Water Res before submission (B1 defense)",
+  "all_leading_env_n": 31,
+  "all_specialized_n": 57,
+  "all_peripheral_n": 35,
+  "all_total_n": 123,
+  "all_leading_env_pct": 25.2,
+  "all_leading_plus_specialized_pct": 71.5,
+  "c2_leading_env_n": 20,
+  "c2_specialized_n": 21,
+  "c2_peripheral_n": 4,
+  "c2_total_n": 45,
+  "c2_leading_env_pct": 44.4,
+  "c2_leading_plus_specialized_pct": 91.1,
+  "all_specialized_pct": 46.3,
+  "all_peripheral_pct": 28.5,
+  "c2_specialized_pct": 46.7,
+  "c2_peripheral_pct": 8.9
+ },
+ "p3_claim_validation_asymmetry": {
+  "_generated": "2026-05-31, scripts/p3_claim_validation.py; L3 human-locked 2026-06-01",
+  "_axes": "CLAIM axis (rule-based first pass + human spot-check of all rule-tagged L3) x VALIDATION axis (human-verified audit, 8 kept / 6 quant-paired)",
+  "n_broad_layer": 123,
+  "field_relevance_claimed_yes_n": 120,
+  "field_relevance_claimed_yes_pct": 97.6,
+  "_claimed_note": "binary field_relevance_claimed is near-universal (boilerplate, 120/123); NOT a usable asymmetry denominator, used only for the 'claim relevance' framing line. Prior 119/96.7 was a transcription error; raw recompute = 120/123 = 97.6%.",
+  "claim_grade_distribution_human_locked": {
+   "L0_disclaimer": 4,
+   "L1_futurework": 8,
+   "L2_generic": 52,
+   "L3_decision": 12,
+   "L_none": 47
+  },
+  "l3_human_lock": {
+   "n_rule_based_L3": 15,
+   "n_locked_L3": 12,
+   "demoted_ids": [
+    "022",
+    "109",
+    "123"
+   ],
+   "_note": "all 15 rule-tagged L3 hand-reviewed 2026-06-01; 3 demoted as documented false positives (DECISION regex fired inside a caveat/future-work clause: 022 future-work, 109/123 limitation caveats). 0/12 validation is human-verified, no longer second-rater-pending."
+  },
+  "verified_validation_distribution": {
+   "none": 115,
+   "qualitative": 2,
+   "quantitative_paired": 6
+  },
+  "asymmetry_by_framing": {
+   "A_full_corpus_123": {
+    "n": 123,
+    "pct_any_verified_labfield": 6.5,
+    "pct_quant_paired": 4.9
+   },
+   "D_substantive_claim_L2_L3": {
+    "n": 64,
+    "pct_any_verified_labfield": 12.5,
+    "pct_quant_paired": 9.4
+   },
+   "E_C2_remediation_cluster": {
+    "n": 42,
+    "pct_any_verified_labfield": 4.8,
+    "pct_quant_paired": 2.4
+   },
+   "C_strong_decision_claim_L3": {
+    "n": 12,
+    "pct_any_verified_labfield": 0.0,
+    "pct_quant_paired": 0.0
+   },
+   "F_C2_cluster_with_decision_claim": {
+    "n": 7,
+    "pct_any_verified_labfield": 0.0,
+    "pct_quant_paired": 0.0
+   }
+  },
+  "recommended_headline_framing": "E_C2_remediation_cluster",
+  "_headline_rationale": "C2_remediation papers have intrinsic field-relevance purpose (not boilerplate), so 4.8% any / 2.4% quant-paired defeats the 'criticising a benchtop apparatus for not being a field study' rebuttal. Objective cluster axis (Fleiss kappa-validated). The L3 0/12 row is now human-locked and supports the abstract/conclusion headline."
+ },
+ "p5_piecewise_sem": {
+  "_generated": "2026-05-31, scripts/p5_piecewise_sem.py, confirmatory (post OSF lock)",
+  "_verification": "5-angle adversarial workflow (power/P2/spec/impl-audit/TSSEM) + synthesis, 2026-05-31; NO implementation bug, all numbers reproduced to 3-4 decimals",
+  "dag": "year+scale_class+claims -> rigor -> removal <- validates (OSF protocol §14.1)",
+  "eq1_rigor": {
+   "n": 45,
+   "r2": 0.01,
+   "all_paths_nonsig": true,
+   "claims_path": "unestimable (constant: all 45 = yes)"
+  },
+  "eq2_removal": {
+   "n_obs": 166,
+   "n_papers": 38,
+   "rigor_to_removal": {
+    "std_beta": -0.11,
+    "p": 0.395,
+    "ci95": [
+     -0.363,
+     0.143
+    ],
+    "sig": false
+   },
+   "validates_to_removal": {
+    "std_beta": -0.111,
+    "p": 0.408,
+    "ci95": [
+     -0.374,
+     0.152
+    ],
+    "sig": false
+   }
+  },
+  "dsep_basis_set": {
+   "year_indep_removal": 0.312,
+   "scale_indep_removal": 0.064,
+   "claims_indep_removal": null,
+   "validates_indep_rigor": 0.532
+  },
+  "fishers_c": {
+   "C": 9.08,
+   "df": 6,
+   "p": 0.169,
+   "global_fit": "not rejected (trivially: nothing predicts anything under low power)"
+  },
+  "power_analysis": {
+   "icc_removal_logit": 0.579,
+   "effective_n": 56.3,
+   "n_papers": 38,
+   "rigor_is_level2": "paper-constant; effective n bounded by 38 papers, NOT 166 outcome rows",
+   "mde_at_n_papers_80pct": 0.467,
+   "sim_power_moderate_beta_0.30": 0.46,
+   "sim_power_large_beta_0.50": 0.72,
+   "posthoc_power_observed_beta_0.11": "0.07-0.13"
+  },
+  "H5_PASS": false,
+  "null_status": "INCONCLUSIVE_UNDERPOWERED",
+  "_verdict": "H5 fails but design underpowered (power at beta=0.30 = 0.46 < 0.80). Report as 'no evidence of, but underpowered to rule out, a causal effect' NOT a demonstrated null. Root cause = methodological homogeneity of 45-paper pool (claims 100% yes, validates yes-cell n=2, scale large-cell n=1, rigor ceiling 0-3) = itself a publishable finding.",
+  "_tier_consequence": "JHM critical review (reframe 2026-06-01, was ES&T research article): no main path significant under any defensible spec, so causal-integration novelty does not materialise. SEM reframed as inconclusive underpowered capstone (demoted to SI path diagram) motivating 'the evidence base cannot yet support causal SEM'. The three pre-registered nulls become field-maturity evidence, not a research failure.",
+  "_validates_caveat": "paper-level (primary outcome) validates->removal IS sig (Pearson r=-0.332 p=0.042; drop-yes r=-0.424 p=0.009; non-validating studies report ~19pp higher removal) but washes out under pre-registered full-outcome pooling (p=0.301/0.408). Suggestive sandbox-optimism inflation, underpowered/aggregation-dependent, NOT headline."
+ },
+ "p2_metaregression_h4b": {
+  "_generated": "2026-05-31, scripts/p2_metareg_h4b.py, confirmatory (pre-registered §13 + H4b)",
+  "_estimator": "REML multilevel (random intercept/paper); approximates pre-registered rma.mv+CR2 (R unavailable)",
+  "uncertainty_reported_in_pool": "0/166 outcomes report a usable numeric uncertainty value (8 outcomes name SD as the dispersion type, e.g. papers 064/099 plot mean +/- SD as figure error bars, but transcribe no number; the rest are silent). A P4/R1 finding; forest + heterogeneity variance is therefore imputed (n per §15 #6).",
+  "heterogeneity": {
+   "_role": "Methods promised I2/tau2/Q; here they are, with the honest caveat that 0/166 outcomes report a usable numeric uncertainty value so within-study variance is imputed.",
+   "k_outcomes": 166,
+   "Q": 93.443,
+   "df": 165,
+   "Q_p": 1.0,
+   "tau2_logit": 0.0,
+   "I2_pct": 0.0,
+   "_imputation_caveat": "formal Q/tau2/I2 are CONDITIONAL on imputed replicate n. At n in {2,3,5} I2=0% (imputed sampling variance swamps between-study signal); only at n=10 does I2 reach 39.5%. They are therefore uninformative as reported and not used as a headline.",
+   "i2_sensitivity_band": {
+    "n2": 0.0,
+    "n3": 0.0,
+    "n5": 0.0,
+    "n10": 39.5
+   },
+   "preferred_summary_imputation_free": {
+    "icc_paper": 0.579,
+    "pct_variance_between_papers": 57.9,
+    "var_between_papers": 3.868,
+    "var_within_paper_between_outcomes": 2.814,
+    "_note": "intercept-only multilevel decomposition on logit-removal; needs NO sampling-variance imputation. 57.9% of random variance sits between papers (matches SEM icc_removal_logit=0.579). This is the heterogeneity summary the manuscript should cite, not the imputation-dependent I2/tau2/Q."
+   }
+  },
+  "rf_prescreen": {
+   "oob_r2": 0.569,
+   "n_complete": 64,
+   "ranked_importance": {
+    "log_init_conc": 0.566,
+    "log_duration": 0.176,
+    "log_meas_days": 0.169,
+    "year": 0.086,
+    "rigor": 0.042,
+    "validates": 0.023,
+    "scale_class": 0.015
+   },
+   "_finding": "reported removal is driven by PHYSICAL covariates (initial concentration, time), NOT methodological ones (rigor/scale/validates all near-bottom)"
+  },
+  "meta_regression": {
+   "n_obs": 64,
+   "n_papers": 18,
+   "bonferroni_alpha": 0.0083,
+   "log_init_conc": {
+    "beta": -0.391,
+    "p": 0.03,
+    "sig_bonferroni": false
+   },
+   "log_meas_days": {
+    "beta": 1.765,
+    "p": 0.02,
+    "sig_bonferroni": false
+   },
+   "validates": {
+    "beta": -0.529,
+    "p": 0.0096,
+    "sig_bonferroni": false
+   },
+   "rigor": {
+    "beta": -0.131,
+    "p": 0.518,
+    "sig_bonferroni": false
+   },
+   "year": {
+    "beta": 0.004,
+    "p": 0.989,
+    "sig_bonferroni": false
+   },
+   "log_duration": {
+    "beta": -1.256,
+    "p": 0.104,
+    "sig_bonferroni": false
+   },
+   "_verdict": "NO methodological moderator survives Bonferroni. validates closest (p=0.0096 > 0.0083). Physical covariates (conc/time) are the real drivers. n=64/18 complete-case (conc/time missingness) = limitation."
+  },
+  "h4b_descriptive": {
+   "n_papers": 38,
+   "spearman_rho": 0.066,
+   "spearman_p": 0.696,
+   "pearson_r": 0.101,
+   "pearson_p": 0.548,
+   "direction": "positive",
+   "H4b_supported": false,
+   "_verdict": "pre-registered as descriptive Spearman rho<0 p<0.05; observed rho=+0.066 (flat, near zero) -> NOT supported. Confirmatory null, consistent with SEM + meta-reg. The Yang/ML4Env rigor-performance inflation does NOT replicate."
+  },
+  "homogeneity": {
+   "_role": "the substantive reframe: pool too uniform to support a powered causal test = itself the P4/P5 finding",
+   "claims_pct_one_value": 100.0,
+   "claims_entropy_normalized": 0.0,
+   "scale_class_dominant_share": 0.62,
+   "scale_class_entropy_normalized": 0.68,
+   "validates_dominant_share": 0.53,
+   "validates_entropy_normalized": 0.762,
+   "rigor_mean_of_5": 1.356,
+   "rigor_max_observed": 3,
+   "rigor_pct_le_2": 91.1,
+   "removal_mean_pct": 70.62,
+   "removal_cv": 0.349,
+   "removal_pct_ge_90": 34.2
+  }
+ },
+ "p5_bayesian_exploratory": {
+  "_generated": "2026-05-31, scripts/p5_bayesian_sem.py, EXPLORATORY (not pre-registered)",
+  "_purpose": "honest-uncertainty layer: NOT to rescue significance (same data/n=same info) but to report the inconclusive result as posterior credible intervals",
+  "model": "removal_logit ~ rigor + validates + (1|paper); weakly-informative N(0,1) priors on standardized scale",
+  "n_obs": 166,
+  "n_papers": 38,
+  "diagnostics": {
+   "rhat_rigor": 1.0,
+   "rhat_validates": 1.001,
+   "ess_rigor": 1721,
+   "ess_validates": 1718,
+   "converged": true
+  },
+  "icc_posterior_mean": 0.581,
+  "icc_posterior_hdi94": [
+   0.428,
+   0.724
+  ],
+  "rigor_to_removal": {
+   "post_mean": -0.113,
+   "hdi94": [
+    -0.362,
+    0.15
+   ],
+   "P_beta_lt_0": 0.802,
+   "P_practically_null": 0.405,
+   "P_at_least_moderate": 0.084
+  },
+  "validates_to_removal": {
+   "post_mean": -0.108,
+   "hdi94": [
+    -0.363,
+    0.174
+   ],
+   "P_beta_lt_0": 0.78,
+   "P_practically_null": 0.41,
+   "P_at_least_moderate": 0.086
+  },
+  "_verdict": "Posterior mean (-0.113) reproduces frequentist beta (-0.110), cross-validating both. 94% HDI straddles 0 AND reaches moderate territory: data cannot rule out a moderate effect (P|beta|>=0.3=0.08) nor confirm one. rigor effect leans negative (P(beta<0)=0.80, hypothesized direction) but unresolved. Honest Bayesian statement of the underpowered-inconclusive verdict, NOT a demonstrated null."
+ },
+ "p3_concentration_realism": {
+  "_generated": "2026-05-31, scripts/p3_concentration_realism.py, EXPLORATORY (not pre-registered)",
+  "_idea_origin": "user, from the §13 finding that initial concentration dominates reported removal (RF importance 0.566)",
+  "_unit": "paper x contaminant_specific cell (median conc/cell), NOT outcome rows",
+  "_benchmarks": "data/reference/contaminant_benchmarks.json (USGS/USEPA/peer-reviewed, retrieved 2026-05-31); two anchors: MCL (reference only) + realistic dissolved-plume max (the test)",
+  "n_benchmarked_cells": 28,
+  "n_benchmarked_papers": 22,
+  "exceeds_realistic_plume": {
+   "n_cells": 9,
+   "pct_cells": 32.1,
+   "n_papers": 8,
+   "pct_papers": 36.4
+  },
+  "robust_exceedances": {
+   "_note": "hard to attack: cannot plausibly be a realistic dissolved groundwater plume",
+   "TCE": {
+    "papers": [
+     "044",
+     "099"
+    ],
+    "conc_mgL": [
+     931.9,
+     459.9
+    ],
+    "plume_max_mgL": 250,
+    "x_plume": [
+     3.73,
+     1.84
+    ],
+    "note": "near DNAPL aqueous solubility (~1100), above even extreme field cores"
+   },
+   "Cr_VI_high": {
+    "papers": [
+     "007",
+     "021",
+     "025"
+    ],
+    "conc_mgL": [
+     75,
+     160,
+     200
+    ],
+    "plume_max_mgL": 5.8,
+    "x_plume": [
+     12.9,
+     27.6,
+     34.5
+    ],
+    "note": "industrial-wastewater level, not groundwater-plume level (USGS Hinkley/Topock max 5.8)"
+   }
+  },
+  "benchmark_sensitive_exceedances": {
+   "_note": "down-weighted: a spill/wastewater-remediation framing could justify mg/L, so benchmark choice is contestable",
+   "sulfanilamide": {
+    "papers": [
+     "014",
+     "022"
+    ],
+    "conc_mgL": 8.61,
+    "x_plume": 861,
+    "note": "antibiotic environmental occurrence ng/L-ug/L; mg/L defensible only under spill/wastewater framing"
+   },
+   "alachlor": {
+    "papers": [
+     "075"
+    ],
+    "conc_mgL": 10,
+    "x_plume": 20,
+    "note": "pesticide; ag groundwater ug/L; n=1"
+   }
+  },
+  "within_realistic_range": "nitrobenzene (all 3 papers <=591 mg/L plume max), Fe (AMD framing, <=2000), salinity (seawater by construction), most heavy metals",
+  "mcl_reference_only": {
+   "median_x_above_mcl": 216.7,
+   "_note": "reported as reference point ONLY; exceeding MCL is expected/correct for a remediation study, NOT a critique"
+  },
+  "link_to_p2_metareg": "reported removal is dominated by initial concentration (RF 0.566); ~1/3 of pool papers set that concentration above realistic field plumes, so headline removal is governed by an often-unrealistic experimental knob = a concentration-realism dimension of the lab-field gap (complements P3 paired-validation gap). NO removal-inflation direction claimed (sec p5 beta weak).",
+  "_caveats": "n=22 benchmarkable papers (half the 45-pool); some benchmarks are class proxies; antibiotic/pesticide cases benchmark-sensitive. Descriptive only; no underpowered exceedance-vs-removal test run."
+ },
+ "p4_rigor_dimensions": {
+  "_generated": "2026-06-01, from data/gold_standard/extraction/extraction_paper_v2.csv (pool_status in HIGH/CONTINGENT)",
+  "_granularity": "PAPER-LEVEL satisfaction of each binary dimension across the 45-paper pool. NOTE R1 here is paper-level (4/45 papers report any uncertainty somewhere); the §6 headline '0 of 166 outcomes report a usable numeric uncertainty value' is OUTCOME-LEVEL and lives in p2_metaregression_h4b.uncertainty_reported_in_pool. Both are true at different units; figures must label this axis paper-level.",
+  "n_pool_papers": 45,
+  "dimensions": {
+   "R1_reports_uncertainty": {
+    "n_yes": 4,
+    "pct_yes": 8.9,
+    "label": "Reports uncertainty (SD/SE/CI)"
+   },
+   "R2_n_replicates_geq_3": {
+    "n_yes": 5,
+    "pct_yes": 11.1,
+    "label": "Replicates >= 3"
+   },
+   "R3_controls_included": {
+    "n_yes": 27,
+    "pct_yes": 60.0,
+    "label": "Experimental controls"
+   },
+   "R4_long_term_geq_30d": {
+    "n_yes": 15,
+    "pct_yes": 33.3,
+    "label": "Long-term (>= 30 d)"
+   },
+   "R5_field_validation_or_real_water": {
+    "n_yes": 10,
+    "pct_yes": 22.2,
+    "label": "Field validation / real groundwater"
+   }
+  },
+  "composite_check": "sum of n_yes = 4+5+27+15+10 = 61; 61/45 = 1.356 = rigor_mean_of_5 (consistency anchor)",
+  "rigor_score_distribution": {
+   "0": 7,
+   "1": 19,
+   "2": 15,
+   "3": 4,
+   "4": 0,
+   "5": 0
+  },
+  "_dist_note": "0->5 composite; ceiling at 3 (no paper scores 4 or 5). Distribution sums to 45; 0-2 share = 41/45 = 91.1%."
+ },
+ "human_irr": {
+  "_generated": "2026-05-31 scripts/coder_irr.py; surfaced into stats 2026-06-01",
+  "_source": "data/extracted/coder_irr_report.json",
+  "_design": "coder1 (non-blind census) vs coder2 (blind re-check), n=18 overlap papers. Non-blind-vs-blind human agreement (reproducibility of the scheme), not two-blind reliability.",
+  "objective_fields_mean_kappa": 0.701,
+  "objective_micro_raw_agreement": 0.917,
+  "interpretive_fields_mean_kappa": 0.603,
+  "_mean_caveat": "The mean kappa is dragged down by the kappa paradox on near-constant fields: where both coders agree on a rare/constant value, expected-by-chance agreement approaches observed, so kappa collapses toward 0 even though raw agreement is high. Report per-field kappa WITH observed agreement (po) so the paradox is visible; cite the micro raw agreement (0.917) as the metric comparable to the LLM-vs-human F1.",
+  "per_field": {
+   "scale_class": {
+    "kappa": 1.0,
+    "po": 1.0,
+    "type": "objective"
+   },
+   "porous_medium": {
+    "kappa": 1.0,
+    "po": 1.0,
+    "type": "objective"
+   },
+   "paired_field_validation": {
+    "kappa": 1.0,
+    "po": 1.0,
+    "type": "objective"
+   },
+   "R4_long_term_geq_30d": {
+    "kappa": 1.0,
+    "po": 1.0,
+    "type": "objective"
+   },
+   "R5_field_validation_or_real_water": {
+    "kappa": 1.0,
+    "po": 1.0,
+    "type": "objective"
+   },
+   "geometry": {
+    "kappa": 0.796,
+    "po": 0.889,
+    "type": "objective"
+   },
+   "real_soil_or_sediment_used": {
+    "kappa": 0.769,
+    "po": 0.944,
+    "type": "objective"
+   },
+   "field_parameters_used": {
+    "kappa": 0.727,
+    "po": 0.889,
+    "type": "objective"
+   },
+   "R1_reports_uncertainty": {
+    "kappa": 0.556,
+    "po": 0.778,
+    "type": "objective"
+   },
+   "water_type": {
+    "kappa": 0.455,
+    "po": 0.667,
+    "type": "objective",
+    "_low": "genuinely interpretive; po moderate"
+   },
+   "R3_controls_included": {
+    "kappa": 0.111,
+    "po": 0.556,
+    "type": "objective",
+    "_low": "GENUINELY low: po=0.556 is itself only moderate, not a paradox. Most interpretive of the rigor dimensions; what counts as a control is judgement-dependent. Flag explicitly in SI."
+   },
+   "real_groundwater_used": {
+    "kappa": 0.0,
+    "po": 0.944,
+    "type": "objective",
+    "_paradox": "TRUE kappa paradox: po=0.944 (coders agree 17/18) but field is near-constant 'no', so chance agreement = observed agreement and kappa is undefined-to-0. High agreement, NOT low reliability."
+   },
+   "field_relevance_claimed": {
+    "kappa": null,
+    "po": 1.0,
+    "type": "objective",
+    "_paradox": "constant (all yes): kappa undefined, po=1.0"
+   },
+   "R2_n_replicates_geq_3": {
+    "kappa": null,
+    "po": 1.0,
+    "type": "objective",
+    "_paradox": "constant: kappa undefined, po=1.0"
+   },
+   "field_relevance_level": {
+    "kappa_weighted": 0.776,
+    "exact_agreement": 0.889,
+    "type": "interpretive_ordinal"
+   },
+   "experiment_role": {
+    "kappa": 0.429,
+    "po": 0.556,
+    "type": "interpretive",
+    "_low": "interpretive 5-category field; moderate"
+   },
+   "control_type": {
+    "kappa": 0.075,
+    "po": 0.167,
+    "type": "diagnostic_only",
+    "_excluded": "NOT in any reported finding; LLM/coder disagreement so severe (po=0.167) it is reported as a single-column diagnostic only, never used as data."
+   }
+  },
+  "_si_table": "render per_field as Table S-IRR with columns field / kappa / observed-agreement / type; the three flagged rows (R3 low, real_groundwater paradox, control_type excluded) carry footnotes."
+ },
+ "p3_realism_audit": {
+  "_metric": "P3 multi-axis experimental-realism audit (EXPLORATORY, not pre-registered)",
+  "_design_note": "Four ORTHOGONAL field-setup axes, each on its own disclosed denominator. NOT a composite quality score; never regressed on removal. Co-occurrence counts are descriptive ('how many lab-convenience choices stack up'), not a rigor grade. Avoids the composite-rigor-score paradigm rejected by ES&T.",
+  "_timescale_benchmark": "Field ISCO reaction weeks-months; full ISCO/ISCR/PRB/pump-and-treat 2-10+ years, decades at complex sites (NRC 2013: 50-100 y hardest plumes). Sources: FRTR ERD/ISCR matrices; Guo & Brusseau 2017; NRC 2013.",
+  "n_pool_papers": 45,
+  "per_axis_prevalence": {
+   "synthetic_water_matrix": {
+    "n_codable": 45,
+    "n_departing": 35,
+    "pct_departing": 77.8
+   },
+   "timescale_under_30d": {
+    "n_codable": 38,
+    "n_departing": 23,
+    "pct_departing": 60.5
+   },
+   "concentration_above_plume": {
+    "n_codable": 22,
+    "n_departing": 8,
+    "pct_departing": 36.4
+   },
+   "bench_scale_reference_only": {
+    "n_codable": 45,
+    "n_departing": 16,
+    "pct_departing": 35.6
+   }
+  },
+  "scale_distribution": {
+   "pilot": 28,
+   "bench": 16,
+   "large": 1
+  },
+  "water_matrix_distribution": {
+   "no": 35,
+   "yes": 10
+  },
+  "multi_axis_cooccurrence_3axis": {
+   "_axes": [
+    "timescale_under_30d",
+    "synthetic_water_matrix",
+    "bench_scale"
+   ],
+   "n_codable_all3": 38,
+   "distribution_n_axes_departed": {
+    "0": 3,
+    "1": 12,
+    "2": 13,
+    "3": 10
+   }
+  },
+  "claim_validation_asymmetry": {
+   "denominator_note": "pool papers claiming field relevance AND codable on all 3 near-complete axes (timescale, water, scale)",
+   "n_claiming_and_codable": 38,
+   "n_departing_ge1_axis": 35,
+   "n_departing_ge2_axes": 23,
+   "n_departing_all3_axes": 10,
+   "pct_departing_ge2_axes": 60.5,
+   "n_with_verified_labfield": 2,
+   "n_with_verified_quant_paired": 1,
+   "pct_with_verified_labfield": 5.3
+  },
+  "headline": "Among pool papers claiming field relevance and codable on all three near-complete axes (timescale, water matrix, scale; n=38), 60.5% depart from field reality on >=2 axes simultaneously, yet only 5.3% provide any verified lab-field evidence and 1 a quantitative paired comparison."
+ }
+}

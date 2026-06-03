@@ -1,0 +1,636 @@
+{
+  "model_id": null,
+  "gate": 0.8,
+  "blocks": {
+    "A": {
+      "block": "A_population_census",
+      "n_scored": 18,
+      "n_total": 18,
+      "objective_gate_f1": 0.915,
+      "objective_n_cells": 346,
+      "interpretive_weighted": 0.722,
+      "interpretive_exact": 0.694,
+      "interpretive_n_cells": 36,
+      "interpretive_fields": [
+        "duration_basis",
+        "experiment_role",
+        "field_relevance_level",
+        "scale_class_basis"
+      ],
+      "interpretive_detail": {
+        "experiment_role": {
+          "n": 18,
+          "exact": 0.5,
+          "weighted": 0.5,
+          "ordinal": false
+        },
+        "field_relevance_level": {
+          "n": 18,
+          "exact": 0.889,
+          "weighted": 0.944,
+          "ordinal": true
+        }
+      },
+      "diagnostic_fields": {
+        "control_type": {
+          "n": 18,
+          "exact": 1,
+          "llm_values": {
+            "none": 12,
+            "untreated": 6
+          }
+        }
+      },
+      "overall_strict_f1": 0.896,
+      "categorical_numeric_micro_f1": 0.898,
+      "list_mean_f1": 0.858,
+      "per_field_f1": {
+        "experiment_role": 0.5,
+        "R3_controls_included": 0.556,
+        "water_type": 0.667,
+        "study_duration_days": 0.706,
+        "R1_reports_uncertainty": 0.722,
+        "field_parameters_used": 0.833,
+        "monitoring_methods": 0.858,
+        "geometry": 0.889,
+        "porous_medium": 0.944,
+        "field_relevance_level": 0.944,
+        "length_cm": 0.944,
+        "scale_class": 1.0,
+        "field_relevance_claimed": 1.0,
+        "real_groundwater_used": 1.0,
+        "real_soil_or_sediment_used": 1.0,
+        "paired_field_validation": 1.0,
+        "R2_n_replicates_geq_3": 1.0,
+        "R4_long_term_geq_30d": 1.0,
+        "R5_field_validation_or_real_water": 1.0,
+        "year": 1.0,
+        "width_cm": 1.0,
+        "height_cm": 1.0
+      },
+      "fields_excluded_human_na": {
+        "scale_class_basis": 18,
+        "duration_basis": 18,
+        "contaminant_phase": 18,
+        "water_type": 12,
+        "width_cm": 1,
+        "study_duration_days": 1
+      },
+      "llm_filled_when_human_na": {
+        "scale_class_basis": 18,
+        "duration_basis": 18,
+        "contaminant_phase": 18,
+        "water_type": 5
+      },
+      "per_paper": {
+        "030": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": false,
+            "monitoring_methods": 1.0
+          }
+        },
+        "033": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": false,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "038": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.8
+          }
+        },
+        "041": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": false,
+            "monitoring_methods": 1.0
+          }
+        },
+        "048": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "053": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": false,
+            "porous_medium": true,
+            "water_type": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": false,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": false,
+            "monitoring_methods": 0.86
+          }
+        },
+        "059": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.8
+          }
+        },
+        "061": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "water_type": false,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": false,
+            "monitoring_methods": 1.0
+          }
+        },
+        "062": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": false,
+            "paired_field_validation": true,
+            "field_relevance_level": 0.5,
+            "experiment_role": true,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.67
+          }
+        },
+        "067": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "water_type": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": false,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.8
+          }
+        },
+        "080": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "water_type": false,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": false,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.86
+          }
+        },
+        "083": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": false,
+            "paired_field_validation": true,
+            "field_relevance_level": 0.5,
+            "experiment_role": true,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 0.0
+          }
+        },
+        "085": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "hydraulic_only",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "086": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "none",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "105": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": false,
+            "porous_medium": true,
+            "water_type": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "other",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": false,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "110": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": false,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "other",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": true,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "height_cm": true,
+            "study_duration_days": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "111": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": false,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": false,
+            "control_type": {
+              "human": "other",
+              "llm": "untreated"
+            },
+            "R1_reports_uncertainty": false,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "monitoring_methods": 1.0
+          }
+        },
+        "112": {
+          "scored": true,
+          "fields": {
+            "scale_class": true,
+            "geometry": true,
+            "porous_medium": true,
+            "water_type": true,
+            "field_relevance_claimed": true,
+            "real_groundwater_used": true,
+            "real_soil_or_sediment_used": true,
+            "field_parameters_used": true,
+            "paired_field_validation": true,
+            "field_relevance_level": 1.0,
+            "experiment_role": true,
+            "control_type": {
+              "human": "other",
+              "llm": "none"
+            },
+            "R1_reports_uncertainty": false,
+            "R2_n_replicates_geq_3": true,
+            "R3_controls_included": true,
+            "R4_long_term_geq_30d": true,
+            "R5_field_validation_or_real_water": true,
+            "year": true,
+            "length_cm": true,
+            "width_cm": true,
+            "height_cm": true,
+            "study_duration_days": false,
+            "monitoring_methods": 0.67
+          }
+        }
+      },
+      "sheet": "block_a_blind_recheck.csv",
+      "blind": true
+    }
+  },
+  "A_gate_pass": true
+}

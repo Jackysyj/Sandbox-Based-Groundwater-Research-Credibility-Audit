@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-05-31T16:17:05",
+  "n_slots": 3,
+  "n_ok": 3,
+  "ready_to_run": true,
+  "slots": [
+    {
+      "slot": "qwen",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "api_key_env": "QWEN_API_KEY",
+      "api_key_present": true,
+      "chain_attempted": [
+        {
+          "status": "error",
+          "requested_model": "qwen-3.7",
+          "returned_model": null,
+          "content": null,
+          "latency_ms": 326,
+          "prompt_tokens": null,
+          "completion_tokens": null,
+          "total_tokens": null,
+          "error": "NotFoundError: Error code: 404 - {'error': {'message': 'The model `qwen-3.7` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}, 'request_id': '251de029-9c02-97ae-b7a5-48872063c7f3'}"
+        },
+        {
+          "status": "ok",
+          "requested_model": "qwen3.7-max",
+          "returned_model": "qwen3.7-max",
+          "content": "ok",
+          "latency_ms": 8961,
+          "prompt_tokens": 30,
+          "completion_tokens": 549,
+          "total_tokens": 579,
+          "error": null
+        }
+      ],
+      "selected": {
+        "requested_model": "qwen3.7-max",
+        "returned_model": "qwen3.7-max",
+        "latency_ms": 8961,
+        "total_tokens": 579
+      }
+    },
+    {
+      "slot": "deepseek",
+      "base_url": "https://api.deepseek.com",
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "api_key_present": true,
+      "chain_attempted": [
+        {
+          "status": "ok",
+          "requested_model": "deepseek-v4-pro",
+          "returned_model": "deepseek-v4-pro",
+          "content": "",
+          "latency_ms": 1169,
+          "prompt_tokens": 19,
+          "completion_tokens": 8,
+          "total_tokens": 27,
+          "error": null
+        }
+      ],
+      "selected": {
+        "requested_model": "deepseek-v4-pro",
+        "returned_model": "deepseek-v4-pro",
+        "latency_ms": 1169,
+        "total_tokens": 27
+      }
+    },
+    {
+      "slot": "gemini",
+      "base_url": "https://api.aicodewith.com/v1",
+      "api_key_env": "GEMINI_API_KEY",
+      "api_key_present": true,
+      "chain_attempted": [
+        {
+          "status": "ok",
+          "requested_model": "gemini-3.1-pro-preview",
+          "returned_model": "gemini-3.5-flash",
+          "content": "### 🚀 Welcome to gemini-3.5-flash!\n\nI am **gemini-3.5-flash**, y",
+          "latency_ms": 8882,
+          "prompt_tokens": 24,
+          "completion_tokens": 230,
+          "total_tokens": 254,
+          "error": null
+        }
+      ],
+      "selected": {
+        "requested_model": "gemini-3.1-pro-preview",
+        "returned_model": "gemini-3.5-flash",
+        "latency_ms": 8882,
+        "total_tokens": 254
+      }
+    }
+  ]
+}

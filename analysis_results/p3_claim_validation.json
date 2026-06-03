@@ -1,0 +1,130 @@
+{
+  "metric": "P3 claim-validation asymmetry, 123-paper broad layer",
+  "n_papers": 123,
+  "axes_note": "CLAIM grade = rule-based first pass + human spot-check of all rule-tagged L3 (2026-06-01; 3 false positives demoted, L3 subset now human-locked). VALIDATION = human-verified audit (8 kept, 6 quant-paired).",
+  "field_relevance_claimed_yes_n": 120,
+  "field_relevance_claimed_yes_pct": 97.6,
+  "_field_relevance_note": "binary field_relevance_claimed (near-universal boilerplate); NOT the asymmetry denominator (claim-grade L3 is). Reported for the '97.6% claim relevance' framing line only.",
+  "claim_grade_distribution": {
+    "L_none": 47,
+    "L2_generic": 52,
+    "L0_disclaimer": 4,
+    "L3_decision": 12,
+    "L1_futurework": 8
+  },
+  "l3_human_lock": {
+    "n_rule_based_L3": 15,
+    "n_locked_L3": 12,
+    "demoted": {
+      "022": {
+        "from": "L3_decision",
+        "to": "L1_futurework",
+        "reason": "'further investigation is required to assess applicability' = future-work hedge, not a decision claim"
+      },
+      "109": {
+        "from": "L3_decision",
+        "to": "L2_generic",
+        "reason": "'field-scale efficacy could be constrained by multiple factors' = limitation caveat, not a decision claim"
+      },
+      "123": {
+        "from": "L3_decision",
+        "to": "L2_generic",
+        "reason": "'field-scale ... increasing the likelihood of concentration rebound' = limitation caveat, not a decision claim"
+      }
+    },
+    "_note": "all rule-tagged L3 hand-reviewed; demotions are documented false positives (decision regex fired inside a caveat/future-work clause). 0/12 validation is human-verified, no longer second-rater-pending."
+  },
+  "verified_validation_distribution": {
+    "none": 115,
+    "qualitative": 2,
+    "quantitative_paired": 6
+  },
+  "field_relevance_ladder": {
+    "parameterized": 23,
+    "paired_validation": 9,
+    "claim_only": 73,
+    "real_materials": 15,
+    "none": 3
+  },
+  "asymmetry_by_framing": {
+    "A_full_corpus_123": {
+      "n_denominator": 123,
+      "n_any_verified_labfield": 8,
+      "pct_any_verified_labfield": 6.5,
+      "n_quantitative_paired": 6,
+      "pct_quantitative_paired": 4.9
+    },
+    "B_any_claim_(field_relevance_claimed=yes)": {
+      "n_denominator": 120,
+      "n_any_verified_labfield": 8,
+      "pct_any_verified_labfield": 6.7,
+      "n_quantitative_paired": 6,
+      "pct_quantitative_paired": 5.0
+    },
+    "C_strong_decision_claim_L3": {
+      "n_denominator": 12,
+      "n_any_verified_labfield": 0,
+      "pct_any_verified_labfield": 0.0,
+      "n_quantitative_paired": 0,
+      "pct_quantitative_paired": 0.0
+    },
+    "D_decision_or_generic_L3_L2": {
+      "n_denominator": 64,
+      "n_any_verified_labfield": 8,
+      "pct_any_verified_labfield": 12.5,
+      "n_quantitative_paired": 6,
+      "pct_quantitative_paired": 9.4
+    },
+    "E_C2_remediation_cluster": {
+      "n_denominator": 42,
+      "n_any_verified_labfield": 2,
+      "pct_any_verified_labfield": 4.8,
+      "n_quantitative_paired": 1,
+      "pct_quantitative_paired": 2.4
+    },
+    "F_C2_cluster_with_decision_claim": {
+      "n_denominator": 7,
+      "n_any_verified_labfield": 0,
+      "pct_any_verified_labfield": 0.0,
+      "n_quantitative_paired": 0,
+      "pct_quantitative_paired": 0.0
+    }
+  },
+  "claim_x_validation_crosstab": {
+    "L_none": {
+      "none": 47
+    },
+    "L2_generic": {
+      "none": 44,
+      "qualitative": 2,
+      "quantitative_paired": 6
+    },
+    "L0_disclaimer": {
+      "none": 4
+    },
+    "L3_decision": {
+      "none": 12
+    },
+    "L1_futurework": {
+      "none": 8
+    }
+  },
+  "verified_kept_ids": [
+    "011",
+    "027",
+    "035",
+    "039",
+    "079",
+    "093",
+    "111",
+    "118"
+  ],
+  "verified_quant_paired_ids": [
+    "027",
+    "035",
+    "039",
+    "079",
+    "093",
+    "118"
+  ]
+}

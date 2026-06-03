@@ -1,0 +1,44 @@
+{
+  "metric": "P5 Bayesian path model (EXPLORATORY, not pre-registered) — honest uncertainty layer",
+  "model": "removal_logit ~ rigor + validates + (1|paper); weakly-informative N(0,1) priors on standardized scale",
+  "n_obs": 166,
+  "n_papers": 38,
+  "diagnostics": {
+    "rhat_b_rigor": 1.0,
+    "rhat_b_validates": 1.0007,
+    "ess_b_rigor": 1721,
+    "ess_b_validates": 1718
+  },
+  "icc_posterior": {
+    "mean": 0.581,
+    "hdi94": [
+      0.428,
+      0.724
+    ]
+  },
+  "rigor_to_removal": {
+    "post_mean": -0.1131,
+    "post_sd": 0.137,
+    "hdi94": [
+      -0.3618,
+      0.1496
+    ],
+    "P_beta_lt_0": 0.802,
+    "P_practically_null_abs_lt_0.1": 0.405,
+    "P_at_least_moderate_abs_ge_0.3": 0.084,
+    "rhat": 1.0
+  },
+  "validates_to_removal": {
+    "post_mean": -0.1081,
+    "post_sd": 0.1414,
+    "hdi94": [
+      -0.3628,
+      0.1737
+    ],
+    "P_beta_lt_0": 0.78,
+    "P_practically_null_abs_lt_0.1": 0.41,
+    "P_at_least_moderate_abs_ge_0.3": 0.086,
+    "rhat": 1.0007
+  },
+  "interpretation": "rigor->removal 94% HDI = [-0.3618, 0.1496]: straddles 0 and reaches into moderate territory, so the data CANNOT rule out a moderate effect (P|beta|>=0.3 = 0.084), nor confirm one. This is the honest Bayesian statement of the frequentist underpowered-inconclusive verdict, NOT a demonstrated null. validates->removal posterior leans negative (P(beta<0)=0.78) consistent with the suggestive sandbox-optimism signal, but its HDI also includes 0."
+}
